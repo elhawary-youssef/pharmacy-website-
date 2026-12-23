@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Pharmacy System - order medicines and send prescriptions online." />
+  <title>Medicines | Pharmacy System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top information bar -->
+  <div class="topbar">
+    <div class="container">
+      <span>Open Sat-Thu 9:00 - 22:00</span>
+      <span>Hotline: +20 1211162955</span>
+    </div>
+  </div>
+
+  <!-- Site header and main navigation -->
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" />Pharmacy System</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="medicines.html" class="active">Medicines</a></li>
+          <li><a href="prescription.html">Prescription</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Medicines</h1>
+      <p>Current stock and prices.</p>
+    </div>
+    <img class="wave" src="img/wave.svg" alt="" />
+  </section>
+  <main>
+    <section class="section">
+      <div class="container">
+        <nav class="filters" aria-label="Categories"><a href="#all">All</a><a href="#pain">Pain relief</a><a href="#antibiotic">Antibiotics</a><a href="#allergy">Allergy</a><a href="#vitamin">Vitamins</a><a href="#diabetes">Diabetes</a></nav>
+        <div class="grid" id="list">Loading...</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site footer -->
+  <footer>
+    <div class="container">
+      <div class="grid">
+        <div>
+          <h3>Pharmacy System</h3>
+          <p>Trusted medicines and professional pharmacist advice, online and in store.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="medicines.html">Medicines</a></li>
+            <li><a href="prescription.html">Prescription</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Visit us</h3>
+          <ul>
+            <li>Borg El Arab, Alexandria</li>
+            <li>info@pharmacy-system.example</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Pharmacy System - order medicines and send prescriptions online." />
+  <title>Cart | Pharmacy System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top information bar -->
+  <div class="topbar">
+    <div class="container">
+      <span>Open Sat-Thu 9:00 - 22:00</span>
+      <span>Hotline: +20 1211162955</span>
+    </div>
+  </div>
+
+  <!-- Site header and main navigation -->
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" />Pharmacy System</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="medicines.html">Medicines</a></li>
+          <li><a href="prescription.html">Prescription</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html" class="active">Cart (<span id="cart-count">0</span>)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Your cart</h1>
+      <p>Review and checkout.</p>
+    </div>
+    <img class="wave" src="img/wave.svg" alt="" />
+  </section>
+  <main><section class="section"><div class="container two-col"><div id="list">Loading...</div><div class="form-card"><form id="checkout" action="api/order.php" method="post"><div><label for="name">Full name</label><input type="text" id="name" name="name" /></div><div><label for="phone">Mobile number</label><input type="tel" id="phone" name="phone" /></div><div><label for="address">Delivery address</label><input type="text" id="address" name="address" /></div><button class="btn" type="submit">Checkout</button><p class="status" role="status"></p></form></div></div></section></main>
+
+  <!-- Site footer -->
+  <footer>
+    <div class="container">
+      <div class="grid">
+        <div>
+          <h3>Pharmacy System</h3>
+          <p>Trusted medicines and professional pharmacist advice, online and in store.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="medicines.html">Medicines</a></li>
+            <li><a href="prescription.html">Prescription</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Visit us</h3>
+          <ul>
+            <li>Borg El Arab, Alexandria</li>
+            <li>info@pharmacy-system.example</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/cart.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
